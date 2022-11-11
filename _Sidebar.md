@@ -1,15 +1,15 @@
-# [Home](./home.md)
+# [Home](home)
 
 Getting started with the bare minimum
 
-[About the chart](./about.md)
+[About the chart](about)
 
 Configurations
-- [Cluster security](cluster-security.md)
-- [Creating a certificate issuer](certificate-issuer.md)
-- [Creating a load balancer](load-balancer.md)
-- [Cluster observability](metrics.md)
-- [Logging](logging.md)
+- [Cluster security](cluster-security)
+- [Creating a certificate issuer](certificate-issuer)
+- [Creating a load balancer](load-balancer)
+- [Cluster observability](metrics)
+- [Logging](logging)
 
 Deployment
 

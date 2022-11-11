@@ -5,11 +5,11 @@ Getting started with the bare minimum
 [About the chart](./about.md)
 
 Configurations
-- [Cluster security](./cluster-security.md)
-- [Creating a certificate issuer](./certificate-issuer.md)
-- [Creating a load balancer](./load-balancer.md)
-- [Cluster observability](./metrics.md)
-- [Logging](./logging.md)
+- [Cluster security](cluster-security.md)
+- [Creating a certificate issuer](certificate-issuer.md)
+- [Creating a load balancer](load-balancer.md)
+- [Cluster observability](metrics.md)
+- [Logging](logging.md)
 
 Deployment
 

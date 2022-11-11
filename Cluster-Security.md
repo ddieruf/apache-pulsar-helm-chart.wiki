@@ -1,5 +1,3 @@
-# Cluster Security
-
 Cluster security can be summed up in implementing one technology - TLS. Which means Transport Layer Security. Instead of TLS, you might know SSL as the protocol for securing traffic between a client and server. But quite a few years ago (1999) the SSL protocol spec was deprecated in favor of its successor, TLS.
 
 The Apache Pulsar project utilizes TLS almost everywhere it can. But with so many options, it becomes difficult to ensure you have achieved truly encrypted communications between cluster components. And debugging is especially challenging due to typical TLS issues providing very little direction. Most of the challenges and abstract direction come from the certificate (and it's authority) being used for transport.

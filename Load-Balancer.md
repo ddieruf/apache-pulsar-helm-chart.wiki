@@ -1,5 +1,3 @@
-# Creating a Load Balancer
-
 The Proxy's K8s service defaults to a type of "LoadBalancer". This requires that an existing load balancer service be pre-configured before deploying the chart. The load balancer should have provisions for the http(s) port and the pulsar(+ssl) ports. The default port values are:
 
 ```yaml

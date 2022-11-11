@@ -1,5 +1,3 @@
-# About the chart
-
 Production-grade Apache Pulsar clusters have a huge amount of configurations. Quite a few are very low level and until you know exactly how the cluster will be consumed, the defaults are just fine. But how can you make the distinction between safe defaults and needed customization? This chart attempts to approach a cluster's deployment in a different way from [today's official pulsar helm](https://pulsar.apache.org/docs/helm-overview). There are a few notable differences
 
 ## 1 Life Cycle Management

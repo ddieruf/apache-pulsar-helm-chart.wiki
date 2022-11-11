@@ -1,5 +1,3 @@
-# Component Metrics
-
 The chart has provisions for Prometheus formatted metrics collection and Grafana dashboards for observability.
 
 ## Quick get started

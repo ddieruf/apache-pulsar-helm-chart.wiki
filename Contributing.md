@@ -1,5 +1,3 @@
-# Contributing to the project
-
 If you see an issue or have suggestions of how we can make the chart better please open an issue and suggest.
 
 ## Adding new components

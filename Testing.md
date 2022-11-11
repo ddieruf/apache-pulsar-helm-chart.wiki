@@ -1,5 +1,3 @@
-# Testing
-
 ## Unit Testing
 
 This chart uses the [helm-unittest](https://github.com/quintush/helm-unittest/blob/master/README.md) project to overcome potential mis-configurments and logical mis-alignments. Each K8s object in a component has a set of tests that are run prior to creating a Helm release. Unlike Helm's testing, these tests are not Kubernetes aware. They put the values in a specific state and ensure templating has created well-formed yaml with expected values. A secondary step is taken after the tests pass to do a dry-run in Helm. This is Kubernetes aware and will validate each object's configuration against the given K8's current context version.

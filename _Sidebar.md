@@ -2,30 +2,30 @@
 
 Getting started with the bare minimum
 
-[About the chart](about)
+[About the chart](About-The-Chart)
 
 Configurations
-- [Cluster security](cluster-security)
-- [Creating a certificate issuer](certificate-issuer)
-- [Creating a load balancer](load-balancer)
-- [Cluster observability](metrics)
-- [Logging](logging)
+- [Cluster security](Cluster-Security)
+- [Creating a certificate issuer](Certificate-Issuer)
+- [Creating a load balancer](Load-Balancer)
+- [Cluster observability](Metrics)
+- [Logging](Logging)
 
 Deployment
 
-- [Life cycle stages](./life-cycle-stages.md)
-- [Debugging](./debugging.md)
+- [Life cycle stages](Life-Cycle-Stages)
+- [Debugging](Debugging)
 
 Testing
 
-- [Unit tests](./testing.md#unit-testing)
-- [Integration tests](./testing.md#integration-testing)
+- [Unit tests](Testing#unit-testing)
+- [Integration tests](Testing#integration-testing)
 
-[Contributing a component to the project](./contributing.md)
+[Contributing a component to the project](Contributing)
 
 Component Specifics
 
-- [Metadata store](./metadata-store.md)
-- [Data store](./data-store.md)
-- [Pulsar-Broker](./pulsar-broker.md)
-- [Pulsar-Proxy](./pulsar-proxy.md)
+- [Metadata store](Metadata-Store)
+- [Data store](Data-Store)
+- [Pulsar-Broker](Pulsar-Broker)
+- [Pulsar-Proxy](Pulsar-Proxy)

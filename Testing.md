@@ -33,15 +33,7 @@ Chart test command
 helm test --filter test-suite=secure-edge
 ```
 
-### Custom CA
-
-### Service Monitors
-
-### all secure
-
-### custom tenant namespace topics
-
-## Testing you own cluster configuration
+## Testing your own cluster configuration
 
 Helm testing is designed for dynamics. Say you want to create a Pulsar cluster that was bare minimum but had data persistence.
 
